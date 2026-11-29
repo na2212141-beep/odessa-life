@@ -1,0 +1,9 @@
+{
+  "name": "zhizn-v-odesse",
+  "version": "1.0.0",
+  "description": "Жизнь в Одессе: 3D-игра и мини-сервер мультиплеера",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=16" },
+  "license": "MIT"
+}
